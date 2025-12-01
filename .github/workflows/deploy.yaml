@@ -21,7 +21,7 @@ jobs:
           node-version: 18
 
       - name: Install dependencies
-        run: npm Install
+        run: npm install
 
       - name: Skip Test for CI/CD demo
         run: echo "Skipping tests for this class demo"
